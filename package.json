@@ -1,5 +1,5 @@
 {
-  "name": "speclang",
+  "name": "@dexdat/speclang",
   "version": "1.0.0",
   "description": "SpecLang turns your AI coding assistant into a self-correcting system where every change propagates until your code is perfect.",
   "main": "dist/index.js",
@@ -43,7 +43,9 @@
     "audit:docs": "npm run audit:dual-view-links && node scripts/check_docs_vs_cli_help.js",
     "audit:home-paths": "node scripts/check_home_paths.mjs",
     "check:specdir-parity": "node scripts/check-specdir-parity.mjs",
-    "regenerate:specdir": "node scripts/regenerate-specdir-layer.mjs"
+    "regenerate:specdir": "node scripts/regenerate-specdir-layer.mjs",
+    "release:rehearse": "bash scripts/release-rehearse.sh",
+    "release:publish-dry-run": "bash scripts/release-rehearse.sh --publish-dry-run"
   },
   "allowScripts": {
     "better-sqlite3": true
