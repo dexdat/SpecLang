@@ -87,6 +87,10 @@ validation_results.json
 # history.storage: git (see docs/gitreins-verdicts.md).
 .gitreins/history/
 
+# Rescued verdict/manifest copies from crashed waves are runtime artifacts, held
+# on disk as evidence but never committed (same class as history/ above).
+.gitreins/rescued-*/
+
 # Dev artifacts
 thinking/
 bin.orig2/
