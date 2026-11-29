@@ -889,6 +889,6 @@ MIT
 
 **Status**: Alpha - One working example, solid foundation, much more to build.
 
-**Last Updated**: 2026-11-18
+**Last Updated**: 2026-11-29
 **Specs**: run `python3 scripts/generate_index.py --graph` for the authoritative number.
 **Tests**: run `npm test` for the authoritative number and result; [dated measurement evidence](evidence/readme-25-2026-11-18/transcript.md).
